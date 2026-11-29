@@ -11,7 +11,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "app.opentv"
+        applicationId = "br.com.ldflix.tv"
         minSdk = 23
         targetSdk = 35
         versionCode = 24
