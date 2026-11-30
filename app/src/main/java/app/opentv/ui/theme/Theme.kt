@@ -34,20 +34,12 @@ private val Accent = Color(0xFF7C93FF)
 private val AccentDim = Color(0xFF4B5DB8)
 
 private val DarkScheme = darkColorScheme(
-    primary = Accent,
-    onPrimary = Color(0xFF0A0C14),
-    primaryContainer = AccentDim,
-    onPrimaryContainer = Color(0xFFE6EAFF),
-    secondary = Color(0xFF9AA3C0),
-    background = Color(0xFF07080C),
-    onBackground = Color(0xFFE8EAF0),
-    surface = Color(0xFF0D0F16),
-    onSurface = Color(0xFFE8EAF0),
-    surfaceVariant = Color(0xFF171A24),
-    onSurfaceVariant = Color(0xFFA8AEC0),
-    outline = Color(0xFF2A2F3D),
-    error = Color(0xFFFF6B6B),
-    onError = Color(0xFF1A0505),
+    primary = VermelhoMarca,
+    onPrimary = BrancoTexto,
+    background = PretoFundo,
+    onBackground = BrancoTexto,
+    surface = PretoCard,
+    onSurface = BrancoTexto,
 )
 
 /**
